@@ -1,7 +1,3 @@
-Here’s a concise and practical guide on **"Setting Up Ansible on a Linux Server"**, tailored for real-world usage:
-
----
-
 ## 🛠️ Setting Up Ansible on a Linux Server
 
 Ansible is a powerful open-source automation tool used for configuration management, application deployment, and orchestration. It's agentless and uses SSH to manage remote systems.
